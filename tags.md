@@ -1,3 +1,4 @@
 # 0.0.1
- - [ ] host
- - [v] controller params
+ * [ ] host
+ * [ ] resource singleton 
+ * [v] controller params
