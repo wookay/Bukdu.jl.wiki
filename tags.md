@@ -5,6 +5,7 @@
 * [ ] https
 * [ ] Ecto
 * [ ] import ..
+* [ ] server info
 
 # 0.0.1
 * [x] heroku
