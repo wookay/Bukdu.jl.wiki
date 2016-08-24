@@ -1,10 +1,11 @@
-# 0.0.1
+# 0.0.2
 * [ ] host
 * [ ] plug static
 * [ ] favicon.ico
-* [x] resource singleton 
-* [x] controller params
-
-# 0.0.2
 * [ ] https
 * [ ] Ecto
+
+# 0.0.1
+* [x] heroku
+* [x] resource singleton 
+* [x] controller params
