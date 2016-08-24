@@ -4,6 +4,7 @@
 * [ ] favicon.ico
 * [ ] https
 * [ ] Ecto
+* [ ] import ..
 
 # 0.0.1
 * [x] heroku
