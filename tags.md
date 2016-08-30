@@ -1,11 +1,10 @@
 # 0.0.2
 * [ ] host
-* [ ] plug static
 * [ ] favicon.ico
-* [ ] https
 * [ ] Ecto
-* [ ] import ..
 * [ ] server info
+* [x] plug static
+* [x] import ..
 
 # 0.0.1
 * [x] heroku
