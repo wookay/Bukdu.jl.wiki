@@ -1,7 +1,7 @@
 # 0.0.2
-* [ ] host
 * [ ] server info
 * [ ] Ecto
+* [x] host
 * [x] favicon.ico
 * [x] plug logger
 * [x] plug static
