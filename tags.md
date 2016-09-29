@@ -1,5 +1,7 @@
 # v0.0.3
-* [ ] Ecto
+* [x] HTML Form
+ - [x] FormFile to upload file
+* [x] OAuth2 example
 
 # v0.0.2
 * [x] server info
