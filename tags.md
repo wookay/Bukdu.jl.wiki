@@ -2,6 +2,7 @@
 * [x] HTML Form
  - [x] FormFile to upload file
 * [x] OAuth2 example
+* [x] improve Logger
 
 # v0.0.2
 * [x] server info
