@@ -3,10 +3,10 @@ module Bukdu.Deps.Json
 
 using JSON
 
-function json_decode(::IOBuffer)
+function decode(::IOBuffer)
 end
 
-function json_encode(::Any)::String
+function encode(::Any)::String
 end
 
 end
